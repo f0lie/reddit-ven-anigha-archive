@@ -1,6 +1,6 @@
 # Ven Anīgha Reddit Archive 2024
 
-**Generated:** 2026-11-22 06:23:38 UTC
+**Generated:** 2026-11-29 07:02:39 UTC
 
 **Saved records in this volume:** 234 discussions and 545 comments.
 
@@ -2751,25 +2751,25 @@ I was listening to the recent YouTube video on "Q&A - Freedom through the Right 
 ---
 
 **r/HillsideHermitage** | Posted by WaxyBloom _2024-09-17 14:49:40_
-### [Does the Buddha recommend the eight precepts?](https://www.reddit.com/r/HillsideHermitage/comments/1fj17ig/does_the_buddha_recommend_the_eight_precepts/)
+### [Does the Buddha recommend the eight precepts?]()
 
 For the monks the Buddha says follow the Pāṭimokkha.  For lay followers he says the five precepts (with extra right speech sometimes).  The only place I see the eight precepts is on the uposatha.  Is that correct?
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1fj17ig/does_the_buddha_recommend_the_eight_precepts/lnqtpyz/)** _2024-09-18 15:13:31_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1fj17ig/deleted_by_user/lnqtpyz/)** _2024-09-18 15:13:31_:
 
     > For lay followers he says the five precepts (with extra right speech sometimes).
 
     But does he ever *say* that by keeping just the five precepts, a lay follower who doesn’t see the Dhamma will eventually come to see it, or was he just telling that to [people who were likely only interested in ensuring a good rebirth](https://suttas.hillsidehermitage.org/?q=mn41) with the least possible amount of effort in this life? When the audience was made up of those who regarded themselves as trainees practicing to make further progress even though they were laypeople, they were instructed to practice like monks. In [MN 53](https://suttas.hillsidehermitage.org/?q=mn53), this is compared to a hen who properly sits on her eggs so that her chicks will eventually hatch.
 
     There is no recorded instance in the Suttas of a layperson hearing the Dhamma for the first time, failing to attain Right View on that very occasion, being instructed to observe only the five precepts, and later becoming a *sotāpanna* on the basis of that, which is how people today often hope their practice will unfold. Laypeople who attained Right View were those whose minds were already ripe to realize the Dhamma on the very first encounter, even though externally they had been leading normal lives: their eggs were already on the verge of hatching before meeting the Buddha. Everybody else needs to be "sitting on their eggs" for a good while if awakening is what they’re after, [and that requires giving up sensuality](https://suttas.hillsidehermitage.org/?q=mn36#mn36:17.11-mn36:17.13), even if they still have a job and are externally a "householder".
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1fj17ig/does_the_buddha_recommend_the_eight_precepts/lnuo0kf/)** _2024-09-19 04:48:14_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1fj17ig/deleted_by_user/lnuo0kf/)** _2024-09-19 04:48:14_ *(in reply to a comment not included)*:
 
     >However, before going down this path doesn't the Buddha tell the person to shave his head, wear a robe, and leave all possessions and family/friends behind?
 
     Yes, that seems to be the case. That’s because back then, if someone truly wanted to realize the Dhamma, they wouldn’t have stayed living at home in the first place, so it’s natural that there are hardly any examples of lay renunciates in the Suttas. Hence, all the discourses that deal with profound Dhamma and things like jhānas were given to monks, or to already-attained laypeople in some cases.
 
     Remaining a householder, even while observing the 8 precepts, is somewhat of a compromise in terms of its potential to ripen the mind. However, it is the most realistic path for most people today, and with several years of diligence, it would be sufficient. Not because going forth today is necessarily more cumbersome than it was back then (often it’s the opposite: thanks to social insurance programs in many countries and higher overall safety, your family usually won’t die), but because people’s faculties are generally weaker, and they are more attached to comfort, safety, and certainty, not only to pure sensuality. Granted, few monasteries today are even suitable for practice, whereas back then basically every monastery was.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1fj17ig/does_the_buddha_recommend_the_eight_precepts/lo050or/)** _2024-09-20 04:26:30_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1fj17ig/deleted_by_user/lo050or/)** _2024-09-20 04:26:30_ *(in reply to a comment not included)*:
 
     >Would you say that is mostly kammic/innate or due to environment/education?
 
@@ -3117,7 +3117,19 @@ I also apologize if this was not the most coherent and well organized post. I wa
 **r/HillsideHermitage** | Posted by knwp7 _2024-09-06 13:55:16_
 ### [The axe-handle has finally worn out.](https://www.reddit.com/r/HillsideHermitage/comments/1fafshv/the_axehandle_has_finally_worn_out/)
 
-The axe-handle has finally worn out.
+=============================
+
+Edit: Jan 2025
+
+The original post (below) was hastily titled in present-perfect, where it should have been in present-continuous. My conceit is in assuming that I understand something when I may not have. I think the point of this post should be that one can have what it takes to be "successful" on the path as described by conventional Buddhist-ideas that chase experiences. 
+
+The HH interpretation of Dhamma goes much further; they show me that I am conceited in what I think I have understood.
+
+For that matter, self-evaluation against external standards may be a trap, an invitation to conceit. The only right self-evaluation seems to be in regards to defilements, even small bits of them, that remain in me.
+
+=============================
+
+The axe-handle ~~has finally worn~~ is wearing-out.
 
 # WHAT?
 
@@ -3139,7 +3151,7 @@ I have held back from an urge to make this kind of a post in last many months - 
 
 (What about this post? will it end up in that journal without getting posted? I think not)
 
-While reading and following discussions on r/HillsideHermitage have been rewarding, I have not had any questions to make a post-of around my lived-experience; I have had reasonable good clarity since 2022. Of course there are hypotheticals to ponder over - but I don't engage in them. So I have had nothing to contribute, really, to r/HH - but gained a lot of insights here. My gratitude to the folks here.
+While reading and following discussions on r/HillsideHermitage have been rewarding, I have not had any questions to make a post-of around my lived-experience; I have had reasonable good clarity since 2022. Of course there are hypotheticals to ponder over - but I don't engage in them. So I have had nothing to contribute, really, to r/HH \- but gained a lot of insights here. My gratitude to the folks here.
 
 # BACKGROUND:
 
@@ -3512,7 +3524,7 @@ Based on that, the simile is actually inadequate to be used for the suffering th
 
 Again, it is not my intention to be dismissive of anyone, or wanting to criticize for its own sake. Only I feel that these two points do not fully hold against the suttas.
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljntada/)** _2024-08-24 04:50:22_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljntada/)** _2024-08-24 04:50:22_:
 
     Based on that simile alone, yes, it might seem like a *sotāpanna* experiences largely the same suffering as a puthujjana, just that the amount of it is limited to the remainder of seven lives.
 
@@ -3545,7 +3557,7 @@ Again, it is not my intention to be dismissive of anyone, or wanting to criticiz
     That sounds confusing and somewhat paradoxical, but it's not supposed to make sense from a *puthujjana's* perspective. If it does, and you're still a *puthujjana*, you should be concerned. The Dhamma is "beyond reasoning" (*atakkāvacara),* and can only be experienced by the wise for themselves.
 
     So, whichever way we wish to interpret the simile of the seven grains of sand, it's not seven more existences of more or less the same feelings that you know now as a *puthujjana. Sotāpannas* have only seven existences left not because of a cosmic decree, but because *internally*, that's how little potential for being is left in them (and it may be even less, since it's not that every sotāpanna has to have 7 more existences). So *both* the limited amount of reappearances in the future and the limited amount of suffering in the present are byproducts of the same internal development that makes them, from a *puthujjana*'s point of view, be free from suffering.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljp9oab/)** _2024-08-24 13:29:22_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljp9oab/)** _2024-08-24 13:29:22_ *(in reply to a comment not included)*:
 
     >or it is an over interpretation to consider that the whole sutta applies to a stream enterer.
 
@@ -3556,7 +3568,7 @@ Again, it is not my intention to be dismissive of anyone, or wanting to criticiz
     In order to become a *sotāpanna,* a *puthujjana* must be aiming at the complete cessation of being, and not at the amount of being that he imagines a *sotāpanna* still possesses. The latter is the surefire way to overestimation, while the former is what a heedful person who recognizes[ all being as perilous ](https://suttacentral.net/an1.316-332/en/sujato?lang=en&layout=plain&reference=main&notes=none&highlight=false&script=latin#an1.328_1.1)and all craving as suffering would be doing.
 
     Having set their sights on that *complete* cessation of being, they would along the way pass through the milestone of stream-entry. If they don't aim at that, they're not on the right path to begin with.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljppwu1/)** _2024-08-24 15:08:53_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljppwu1/)** _2024-08-24 15:08:53_ *(in reply to a comment not included)*:
 
     >Could we say it refers to having become able to endure the pressure of *any* type of presently persisting feeling indefinitely, neither giving in, nor denying it?
 
@@ -3579,7 +3591,7 @@ Again, it is not my intention to be dismissive of anyone, or wanting to criticiz
     A *sotāpanna* would continue to engage in the right practices only if he has interest in progressing further at the time, and if he doesn't do them, what he has developed cannot be undone. A (honest) *puthujjana* knows deep down that if he gives those (right) practices up for too long, he will eventually lose the temporary degree of peace that he gained.
 
     To come back to the analogy, the prisoner who knows he's able to escape no matter what doesn't need to perform any sort of mental exercise or remind himself about some aspect of the internal situation of the prison in order to not feel confined. That sense of confinement simply cannot arise.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljq3kmq/)** _2024-08-24 16:25:49_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljq3kmq/)** _2024-08-24 16:25:49_ *(in reply to a comment not included)*:
 
     >It's hard to know for sure as there is room for controversy on the topic. 
 
@@ -3588,26 +3600,26 @@ Again, it is not my intention to be dismissive of anyone, or wanting to criticiz
     >So there is a lot of work left and that is all I need to know.  
 
     The topic is still important because if someone has any semblance of an idea that they already have Right View when they don't, they will not be questioning their understanding of practices like abandoning the hindrances deeply enough. They will simply continue to develop in line with their present insufficient understanding, and there is nothing that can rectify that except acknowledging that the understanding was inaccurate and backtracking all the way back to the beginning. And one of the things that could prompt them to do so would be realizing that they're still ultimately as liable to suffering as they were before, no matter what profound insights or transformative "experiences" they've had.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljsy3ar/)** _2024-08-25 03:03:10_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljsy3ar/)** _2024-08-25 03:03:10_ *(in reply to a comment not included)*:
 
     >How is this not a blatant contradiction?
 
     There are many such "contradictions" in the Suttas, and what the presence of a contradiction indicates is that one's understanding should be revised. You're presented with several fingers, all of which are supposed to be pointing at the moon, even though they're pointing in wildly different directions. Once you arrive at the moon, you realize that all the fingers *were* actually pointing to it, and if you had decided to trust only one and not the others, you would've ended up going in a wrong direction and never arrived at the goal.
 
     In line with the Arrow Sutta, the noble disciple's body weeps, not his mind. The only way to accurately understand what that means is to become a noble disciple oneself.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljszx5q/)** _2024-08-25 03:16:46_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljszx5q/)** _2024-08-25 03:16:46_ *(in reply to a comment not included)*:
 
     >How is that even possible? The way I understand it is that the first arrow are the feelings themselves - something we have no control over.
 
     We have no direct control of them, but with the complete cessation of ignorance, there is the cessation of feelings, in line with *paṭiccasamuppāda.* Even the six-sense base, where the first arrow arises, is said to cease in an Arahant.
 
     And yet, on many occasions, we see the Buddha implicitly or explicitly stating that an Arahant still has feelings, and he obviously still perceives sense objects. Again, if that doesn't make sense, it means one's understanding is deficient. One still hasn't even seen the actual moon that all the fingers are pointing to.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljt0tiv/)** _2024-08-25 03:23:36_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljt0tiv/)** _2024-08-25 03:23:36_ *(in reply to a comment not included)*:
 
     >thus, ascribing this sutta to stream entry ends up redefining stream entry outside of what the buddha specifically teaches, and invalidating a number of other suttas, and damages the dispensation by spreading false dhamma.
 
     No, it shows that what one currently thinks the dispensation is actually isn't, and that those other Suttas that seem "invalidated" had in reality not been sufficiently understood. The Suttas get to decide what the dispensation is, not oneself.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljtivx1/)** _2024-08-25 06:04:26_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljtivx1/)** _2024-08-25 06:04:26_ *(in reply to a comment not included)*:
 
     >The problem with such analogies is that they apply regardless of what is being talked about.
 
@@ -3620,7 +3632,7 @@ Again, it is not my intention to be dismissive of anyone, or wanting to criticiz
     The noble disciple being free from mental (*cetasika)* suffering doesn't mean he only feels the pain of physical sensations, as it's often interpreted. It applies to mental suffering in relation to *mano* as well, and *mano* is part of the body. MN 121 uses the phrase "this very six-sensed body dependent on life", but it's often mistranslated as "the six sense bases dependent on this body", presumably on the assumption that even though the Pāli is perfectly unambiguous, *mano* cannot be part of the body. A perfect example of taking one's views instead of the Suttas as the standard.
 
     This ties in with the inability of one accomplished in view to take any phenomenon as self, for which I provided a reference above. That of course extends to *mano*.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/lju3j5d/)** _2024-08-25 09:55:29_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/lju3j5d/)** _2024-08-25 09:55:29_ *(in reply to a comment not included)*:
 
     >The Buddha is on record for identifying Ānanda's weeping as an expression of sorrow and lamentation (*soka* and *parideva*) when he says, "*alaṁ, ānanda, mā soci mā paridevi"* , which the two quotes above clearly show as belonging to the *cetasikā vedanā* and not to *mano,* i.e. not to the *kāyikā vedanā*.
 
@@ -3631,14 +3643,14 @@ Again, it is not my intention to be dismissive of anyone, or wanting to criticiz
     [AN 5.48](https://suttacentral.net/an5.48/en/sujato?lang=en&layout=plain&reference=main&notes=none&highlight=false&script=latin) is another Sutta that contrasts the *puthujjana* with the *ariyasāvaka*, and says that the latter has "pulled out the poisoned arrow of sorrow", and is "sorrowless, free of thorns" in the face of loss of someone who is dear, which to some people will sound like Arahant (and of course also contradicts the account of Ānanda crying if "sorrowing" is interpreted superficially). But then it goes on to say, he is one who "fully extinguishes himself" (*attānaṃyeva parinibbāpeti),* which means he *isn't* yet an Arahant.
 
     Similarly, even though AN 4.184 states that someone who's free from doubt about the True Dhamma would not fear death, SN 55.21 shows Mahānāma, [who was a noble disciple](https://suttas.hillsidehermitage.org/?q=mn14#mn14:4.2), being concerned about where he would end up in his next life, clearly still being afraid of death—"sorrowing", in a way—to the point where his mindfulness becomes muddled, just like Ven. Ānanda's. That's not because the Buddha overestimated Mahānāmas development, but because the first arrow is still there. Compared with the *puthujjana*, there's no fear there. Compared with the Arahant, there is.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/lju97xu/)** _2024-08-25 10:57:44_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/lju97xu/)** _2024-08-25 10:57:44_ *(in reply to a comment not included)*:
 
     > i have studied the pali suttas for decades (likely long before you were born)
 
     This surely adds a lot of weight your points. 
 
     As has been the case on every occasion I can recall, you fail to realize the subtlety of the points being made, and proceed to refute a strawman, sprinkling in ad-hominems from time to time.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljutz50/)** _2024-08-25 13:46:01_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljutz50/)** _2024-08-25 13:46:01_ *(in reply to a comment not included)*:
 
     >Doesn't the formulation "if I would sorrow" show that they are still subject to these things, but have gained a perspective that can actually draw them out of them, or rather, by which they can pull them out?
 
@@ -3670,31 +3682,31 @@ Again, it is not my intention to be dismissive of anyone, or wanting to criticiz
     I've already laid out my stance in more than enough detail in this thread for anyone who is receptive to benefit from it.
 
     If it still seems unacceptable to you, I would encourage you to simply put the question aside for the time being and revisit it later, after having sincerely dedicated yourself to the training that the Suttas do unambiguously describe. And, to repeat the same heuristic argument I've used elsewhere when the point fails to get across, one has nothing to gain and everything to lose from settling for a watered-down interpretation of the nature of a noble disciple. That decision has very concrete repercussions; it's not just a theoretical matter.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljyqb0v/)** _2024-08-26 04:06:58_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljyqb0v/)** _2024-08-26 04:06:58_ *(in reply to a comment not included)*:
 
     It's not that it occurs "at" *sotāpatti,* in the manner of a singular experience or event, [nor is it that cessation takes time to come about](https://suttas.hillsidehermitage.org/?q=sn22.81). It's not like an object sliding on a surface, which needs time to come to a stop (the Dhamma is *akālika*).
 
     Cessation is an *understanding* that a stream-enterer already partakes in (see MN 9 and MN 38), and the only way to comprehend the cessation of suffering, the third noble truth, is to comprehend the cessation of DO.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljyrjvk/)** _2024-08-26 04:17:42_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljyrjvk/)** _2024-08-26 04:17:42_ *(in reply to a comment not included)*:
 
     Insights, in the broadest sense. "Knowing and seeing things as they are".
 
     Often people, after gaining some sort of groundbreaking insight, end up assuming that that's what the goal was, and that now they're *sotāpannas*. But a *puthujjana* will have many dozens of such transformative recognitions on the way to *sotāpatti.* Assuming he's practicing more or less rightly, on the basis of the Gradual Training and *yoniso manasikāra*, those insights are simply a sign that he might be going in the right direction.
 
     You need to be able to directly know that the first three fetters have worn away, without reference to any other criterion—without needing to *infer* that because you have this new insight that seems so profound and sounds like stream-entry, the first three fetters are broken. Only then is it the real deal.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/ljyw8uq/)** _2024-08-26 05:00:10_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/ljyw8uq/)** _2024-08-26 05:00:10_ *(in reply to a comment not included)*:
 
     >Does this align with the "opanayika" aspect of the Dhamma you reference above?
 
     It mainly refers to instructions or descriptions themselves. An instruction is accurate if following it pushes a *puthujjana* to make right efforts in the direction of stream-entry, and a *sotāpanna* to keep striving for Arahantship. But an account of all the particular behaviors and mental tendencies that a *sotāpanna* or Arahant can or would tend to exhibit would be of little use in that regard, since all the practitioner can do with that is try to emulate the effect without getting any closer to the cause, or at least "undershoot" his striving for the cause.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/lk4062q/)** _2024-08-27 01:54:17_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/lk4062q/)** _2024-08-27 01:54:17_ *(in reply to a comment not included)*:
 
     In theory, the complacency part could also be interpreted as referring to a noble disciple. But it wouldn't make much sense, since even the most complacent *sotāpanna* doesn't imagine sapwood to be heartwood—it's not like he's unaware that he's still not an Arahant. That can only really happen to a *puthujjana*, who is still able to deceive himself to a large degree.
 
     Also, a sotāpanna [can glorify himself and put others down](https://suttacentral.net/sn8.3/en/sujato?lang=en&layout=plain&reference=main&notes=none&highlight=false&script=latin), but not in relation to the Right View. It's inconceivable for the mind to exercise such coarse ownership while also recalling the right understanding of non-ownership it has gained.
 
     The following Sutta (MN 30) might give the impression that the last item is about someone who gets the Right View but doesn't strive further to attain jhānas and formless attainments. Apart from the fact that those are not better than the Right View in themselves (SN 13.11), as seen from the question that prompted it, it's clear that the discourse is in the context of members of other sects. Those people, instead of needing to outright accept or deny the knowledge-and-vision they may have gained, would be forced to acknowledge that there is more to be done anyway. They would start practicing jhāna within the Buddha's framework and, at some point, realize how what they previously thought was wisdom was inadequate.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/a_sotāpannas_suffering/lk43shh/)** _2024-08-27 02:17:35_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ezf1p7/deleted_by_user/lk43shh/)** _2024-08-27 02:17:35_ *(in reply to a comment not included)*:
 
     >So what’s the difference between an arahant and a sotapanna then?
 
@@ -4074,7 +4086,7 @@ Thank you all for any input.
 ---
 
 **r/HillsideHermitage** | Posted by jareddun _2024-08-15 15:45:38_
-### [Restraint and discipline is tiring me?](https://www.reddit.com/r/HillsideHermitage/comments/1esyjg6/restraint_and_discipline_is_tiring_me/)
+### [Restraint and discipline is tiring me?]()
 
 I've since forever felt this resistance to restraint in my daily life. No matter what it is, "something" starts to feel bad after I've restrained myself for a while. Sometimes, it's to the point that I've felt that I'll die of a heart attack or something.
 
@@ -4093,7 +4105,7 @@ So starting today, what I can do to improve? How can I stand against the pull of
 ---
 
 **r/HillsideHermitage** | Posted by wisecameron _2024-08-15 07:31:38_
-### [Enduring the pressure correctly](https://www.reddit.com/r/HillsideHermitage/comments/1esp5sp/enduring_the_pressure_correctly/)
+### [Enduring the pressure correctly]()
 
 Let's say, as a really simple example, that I am sitting down and not engaging with anything else on an external level.  Just sitting still, that's it.  And then, I have a really strong urge to stand up.  I'm using this example because it's so simple, this could equally apply to more coarse situations like an urge to smoke cigarettes.
 
@@ -4107,7 +4119,7 @@ Now here's where it gets confusing to me. Sometimes, I experience a more ambiguo
 
 To rephrase what I said above - when I'm met with an unpleasant abiding, I know that it's wrong to act towards ignoring it or trying to get rid of it.  What happens is that since I don't understand the line between acting and not acting with enough clarity, my ability to endure without actually acting chips away as the perception that I am implicitly acting out due to the arising of phenomena grows stronger.  If I had to guess, I would say that perhaps I just need to endure that too, and I'm still not acting out until I make a conscious choice.  But I could easily be wrong.
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1esp5sp/enduring_the_pressure_correctly/licrph3/)** _2024-08-16 04:03:13_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1esp5sp/deleted_by_user/licrph3/)** _2024-08-16 04:03:13_:
 
     It sounds like you're severely overthinking things and are not realizing that you've already gone down the rabbit hole of restlessness and doubt. Even if the ideas you arrive at are theoretically correct, they won't be so *internally* because they're coming through a mind of doubt.
 
