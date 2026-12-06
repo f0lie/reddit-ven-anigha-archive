@@ -1,6 +1,6 @@
 # Ven Anīgha Reddit Archive 2024
 
-**Generated:** 2026-11-29 07:02:39 UTC
+**Generated:** 2026-12-06 07:07:56 UTC
 
 **Saved records in this volume:** 234 discussions and 545 comments.
 
@@ -4435,7 +4435,7 @@ As always, I am very grateful for any elucidation, May you all be well.
 ---
 
 **r/HillsideHermitage** | Posted by Altruistic_Guard_251 _2024-07-19 11:27:10_
-### [A Note on Etymology (and Semantics, I guess)](https://www.reddit.com/r/HillsideHermitage/comments/1e71ewd/a_note_on_etymology_and_semantics_i_guess/)
+### [A Note on Etymology (and Semantics, I guess)]()
 
 I like to take a few comments in the other thread as an occasion of saying something about the place of etymology, word-derivation, and semantics in understanding the meaning of (Pāli) words. 
 
@@ -4461,7 +4461,7 @@ Bhante writes:
 
 Yes, indeed. Only the attempt to rely solely on etymology in order to rectify this state of affairs is unsound and far to simplistic. 
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e71ewd/a_note_on_etymology_and_semantics_i_guess/ldx6y1m/)** _2024-07-19 12:46:18_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e71ewd/deleted_by_user/ldx6y1m/)** _2024-07-19 12:46:18_:
 
     There certainly is room for different renderings of many Pāli words. I wouldn't take great issue with someone rendering the word *dosa* as either aversion, resistance, or ill will. Translating *saṅkhāra* as fabrication, volitional formation, activity, concoction, etc., or *pīti* as rapture, joy, gladness, bliss, etc., could all be reasonably justified, even though some of them may not fit my personal preference.
 
@@ -4480,7 +4480,7 @@ Yes, indeed. Only the attempt to rely solely on etymology in order to rectify th
     I can acknowledge that this is poorly worded, and sounds as if I'm claiming that I am not interpreting the texts *at all*.
 
     (Edit: It's also possible that I've been using the term "etymology" wrong, in which case I'm happy to be corrected. What I consider when translating is a word's root, what that root is said to mean in an compendium of roots such as [this](https://discourse.suttacentral.net/t/pali-roots-from-the-saddaniti/2471), what Pāli and Sanskrit dictionaries as well as other translators say, and last but certainly not least, the various occurrences of the word/phrase in different contexts across the Vinaya and Nikāyas, which in rare cases does not immediately follow from its derivation, e.g. *nirodha* .This alone leaves me with a list of possible renderings that are very semantically close almost every time, from which I then pick what I think fits best, though I may change my mind to one of the other options later on.)
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e71ewd/a_note_on_etymology_and_semantics_i_guess/le2w6qw/)** _2024-07-20 13:38:01_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e71ewd/deleted_by_user/le2w6qw/)** _2024-07-20 13:38:01_ *(in reply to a comment not included)*:
 
     >With "dead" or historic languages we obviously can't rely on that and apart from context and usage we can only take into account retrospective reconstruction.
 
@@ -4544,7 +4544,7 @@ I have this constant background noise regarding decision this every day and have
 ---
 
 **r/HillsideHermitage** | Posted by Altruistic_Guard_251 _2024-07-17 13:19:53_
-### [On Withstanding the Defilements](https://www.reddit.com/r/HillsideHermitage/comments/1e5i0zr/on_withstanding_the_defilements/)
+### [On Withstanding the Defilements]()
 
 Hello everyone,
 
@@ -4699,7 +4699,7 @@ Thank you for reading, sorry for the long post, I appreciate any comments or poi
 ---
 
 **r/HillsideHermitage** | Posted by anansi1_ _2024-07-16 13:16:09_
-### [Path Press recommended reading](https://www.reddit.com/r/HillsideHermitage/comments/1e4odxk/path_press_recommended_reading/)
+### [Path Press recommended reading]()
 
 I'm interested in reading the writings of Ajahn Nyanamoli Thero, but I've heard 'Meanings,' in particular, can be quite challenging. Is this true? If so, are there any other books on the Path Press Publications website that can help me understand 'Meanings' or any of his other books better?
 
@@ -4707,12 +4707,12 @@ I already have some context from the YouTube videos, I just wanted something in 
 
 Thanks in advance for any recommendations! I really appreciate the help.
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e4odxk/path_press_recommended_reading/ldgpnt3/)** _2024-07-16 15:36:43_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e4odxk/deleted_by_user/ldgpnt3/)** _2024-07-16 15:36:43_:
 
     You'll be much closer to understanding Meanings the way it's supposed to be understood—as descriptions of the way out of suffering that are directly applicable to your own experience—if you've been earnestly putting into practice what is said in Dhamma Within Reach, The Only Way to Jhāna, the Dhamma talks, and of course the Suttas. Limited intelligence is not the real obstacle. 
 
     The more rigorous style of Clearing the Path by Ven. Ñāṇavīra can help point out how various fashionable doctrines and notions are actually not canonical, so it can be useful for those with prior experience with Buddhist teachings and somewhat of an intellectual bent. For those who are totally new, it's probably not strictly essential.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e4odxk/path_press_recommended_reading/ldh59v5/)** _2024-07-16 17:00:55_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1e4odxk/deleted_by_user/ldh59v5/)** _2024-07-16 17:00:55_ *(in reply to a comment not included)*:
 
     I also had gotten interested in his writings early on since he's renowed as a Sutta expert, but was disappointed to find that he's basically just reading the Mahayānist (and Commentarial Theravādin) views—of "Ultimate Non-Conceptual Reality" hidden behind the illusory conventional reality, and that language and concepts induce ignorance—into the Suttas in often roundabout and long-winded ways. He also taught Mahāsi-style noting meditation and "bare awareness" as the means to see through the supposed illusion.
 
@@ -5059,7 +5059,7 @@ It seems as if the term is referring to a specific parameter of “context”, p
 ---
 
 **r/HillsideHermitage** | Posted by wisecameron _2024-06-21 18:38:26_
-### [Clarification regarding HH descriptions of MN10](https://www.reddit.com/r/HillsideHermitage/comments/1dlb8gi/clarification_regarding_hh_descriptions_of_mn10/)
+### [Clarification regarding HH descriptions of MN10]()
 
 Note: I am posting this on request from Venerable Anigha, who will post his response at some point soon.  The perspective I outlined here is, after reading his response, obviously derived from more contemporary perspectives of anapanasati.  I think it's pretty easy to see how I built up this perspective regarding what Ajahn Nyanamoli is talking about, and Venerable Anigha does a great job of explaining why it is incorrect.  From my own experience, what I've outlined here more or less feels like juggling -- he brought up the simile of the mountain cow, and its relevance is quite obvious.  My perspective was obviously wrong somewhere, but without giving up the idea of "moving" from point A to B to C, etc, I don't think I would have ever come around to what is actually meant.  I think that this post -- and his response -- will be very useful for clearing up wrong notions about the practice of anapanasati, especially since I've dove pretty deep into the wrong pond.   With all that said, feel free to contribute your own thoughts about anything I've said, the only goal here is to learn and hopefully help others to connect the dots as well - I'm sure the perspective I've outlined here will be shared by some readers to varying extents (and to many, be obviously incorrect, in which case your input is especially encouraged).
 
@@ -5094,7 +5094,7 @@ So this practice of calming the body is really just the healthiest way to establ
 
 So overall, it seems like we have two categories of "calming" 1) The sutta description, which refers to calming the body and its events - might also include attending to the presence of calm in the body, which I would take to mean being recollected of the fact that as you have this or that unpleasant experience arise, you simultaneously know that the majority of your body is totally calm, kind of putting the discomfort into a greater perspective. 2) Calming of endurance, which is a mental calming, not a bodily calming.
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1dlb8gi/clarification_regarding_hh_descriptions_of_mn10/l9pstoi/)** _2024-06-22 03:36:19_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1dlb8gi/deleted_by_user/l9pstoi/)** _2024-06-22 03:36:19_:
 
     If you're keen on approaching the right view by trying to understand how APS is properly practiced, I would strongly advise sticking to the instructions on the topic found in Ajahn Nyanamoli's two books. If they seem overly terse or somehow inadequate, it's only because they haven't been sufficiently understood, not because anything was omitted.
 
@@ -5163,6 +5163,8 @@ I am trying to understand if they are just critical of some types of meditation,
     You would make some progress and merit by taking on even one precept compared to none, but whether it's enough for the right view is a different question that cannot be answered except in hindsight, just like nobody can tell in advance whether cutting corners here and there in the construction of a building will still allow it to survive a future earthquake. All that can be said is that there are [guidelines](https://suttas.hillsidehermitage.org/?q=mn53#mn53:19.1-mn53:19.5) for proper construction laid down by experts, and that any deviation from that entails a gamble.
 
     Based on what you say, the main reason is not wanting to upset those around you, but it could be that that itself becomes an obstruction to stream entry although it's not as coarse as doing those acts out of pure individual desire (assuming you truly have 0 interest and passion for them internally, which is not a given). Even then, it would still very much partake in the five hindrances, and they are precisely what obstructs the realization of the Dhamma, perpetuating the wrong tacit assumption that unpleasant feeling (e.g., of others being upset with you owing to your practice) is suffering in itself.
+
+    (Post was deleted. The OP had made clear that they are doing well with celibacy, so the above statements were not in reference to that.)
 
 ---
 
@@ -5358,7 +5360,7 @@ Thanks.
 ---
 
 **r/HillsideHermitage** | Posted by craveminerals _2024-06-05 18:34:07_
-### [“Rebirth by choice”?](https://www.reddit.com/r/HillsideHermitage/comments/1d8x7rc/rebirth_by_choice/)
+### [“Rebirth by choice”?]()
 
 
 
@@ -5394,7 +5396,7 @@ Furthermore, take a mendicant who has faith, ethics, learning, generosity, and w
 …. then it goes on like this through the rest of the Brahma realms, and all the way to Nibbana. 
 
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1d8x7rc/rebirth_by_choice/l7h1ukz/)** _2024-06-07 02:51:06_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1d8x7rc/deleted_by_user/l7h1ukz/)** _2024-06-07 02:51:06_:
 
     Firstly, it should be noted that "choices", "thought", and "meditation" here are misleading translations. The first is *saṅkhāra*, which is more like intention or even "inclination" in this context. The second is *citta*, which is something that arises of its own accord and you cannot directly fabricate unlike a thought (*vitakka*), and the third is *vihāra*, which simply means "abiding", not "meditation". Also, the phrasing "They think: ‘If only...’" makes it sound like it's something he's intentionally choosing to bring to mind, but the Pāli is "tassa evaṃ hoti", which simply means "For him there is thus:".
 
@@ -5418,7 +5420,7 @@ Furthermore, take a mendicant who has faith, ethics, learning, generosity, and w
     >“Well, Bhante, now I must go. I have many duties, and much to do.”
 
     —[MN 56](https://suttas.hillsidehermitage.org/?q=mn56)
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1d8x7rc/rebirth_by_choice/l7n0uf4/)** _2024-06-08 05:38:59_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1d8x7rc/deleted_by_user/l7n0uf4/)** _2024-06-08 05:38:59_ *(in reply to a comment not included)*:
 
     Ideally, but not necessarily. A monk who becomes satisfied with his current attainments and is looking forward to a certain rebirth would recognize that he has far greater chances of actually getting there if he remains a monk. So even if pleasure is one's ultimate goal, the more renunciation in this life one can do, the better ([see Udāna 3.2](https://suttacentral.net/ud3.2/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin)). Any benefit lay life and material pursuits may provide is totally transient and limited to this life, and thus hardly a true benefit in the grand scheme of things.
 
