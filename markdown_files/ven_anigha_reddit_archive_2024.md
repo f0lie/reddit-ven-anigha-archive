@@ -1,6 +1,6 @@
 # Ven Anīgha Reddit Archive 2024
 
-**Generated:** 2026-12-06 07:07:56 UTC
+**Generated:** 2026-12-13 13:03:33 UTC
 
 **Saved records in this volume:** 234 discussions and 545 comments.
 
@@ -6122,9 +6122,9 @@ In fewer words :
 **r/HillsideHermitage** | Posted by None _2024-05-05 16:15:41_
 ### [Withdrawal of Life Support equivalent to killing?]()
 
-[deleted]
+[removed]
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ckuulb/withdrawal_of_life_support_equivalent_to_killing/l2s4htk/)** _2024-05-06 03:15:10_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ckuulb/deleted_by_user/l2s4htk/)** _2024-05-06 03:15:10_:
 
     Sorry to hear about the situation.
 
@@ -6133,7 +6133,7 @@ In fewer words :
     Even the most acutely painful *sensations* that you can conceivably experience with your still-functional nervous system cannot compare with the mental anguish of undergoing the actual breakup of the body and aggregates (which could last a long time). People who commit suicide invariably end up regretting it, because they realize death is not as quick and simple of an affair as they assumed it to be.
 
     So you absolutely never want your volition to be directly responsible for another living being having to undergo that experience sooner rather than later. But people, as usual, have a tendency to act out of how *they* feel on an immediate level on account of seeing their loved one in pain, and have a hard time enduring that and maintaining a broader perspective.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ckuulb/withdrawal_of_life_support_equivalent_to_killing/l38g2a0/)** _2024-05-09 03:40:53_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1ckuulb/deleted_by_user/l38g2a0/)** _2024-05-09 03:40:53_ *(in reply to a comment not included)*:
 
     >It’s either he doesn’t go on at all, or stays on until the end, (or the doctors remove him without my consent).
 
