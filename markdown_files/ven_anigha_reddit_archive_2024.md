@@ -1,6 +1,6 @@
 # Ven Anīgha Reddit Archive 2024
 
-**Generated:** 2026-12-13 13:03:33 UTC
+**Generated:** 2026-12-20 04:42:06 UTC
 
 **Saved records in this volume:** 234 discussions and 545 comments.
 
@@ -8500,7 +8500,7 @@ So roughly speaking are these the steps to see the way out of kamupadana and eve
 ---
 
 **r/HillsideHermitage** | Posted by matrixunplugged1 _2024-02-13 20:58:46_
-### [Hello](https://www.reddit.com/r/HillsideHermitage/comments/1aq4cz4/hello/)
+### [Hello]()
 
 Hello,
 
@@ -8508,7 +8508,7 @@ I recently discovered this community, I have gone through many of the posts here
 
 My main question is, since developing the right view involves a lot of critical analysis, the "peripheral view" of different kinds of sensuality whilst staying present with whatever comes up (forgive me for my simplistic and maybe erroneous reduction), if a person is not intelligent enough to properly do the critical analysis, how can one bring one's abilities to that level, is that possible, if so how can I do it? I will start going through all of the HH youtube videos carefully, start reading the suttas , Ajahn Nyanamoli's books/ essays, but would appreciate any other tips. Thank you!
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1aq4cz4/hello/kqctz2w/)** _2024-02-14 07:20:45_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1aq4cz4/deleted_by_user/kqctz2w/)** _2024-02-14 07:20:45_:
 
     Not being *as* able to perform what you call the "critical analysis" and not being able to wrap one's head about all the theoretical nuances is not the central obstacle on the path.
 
