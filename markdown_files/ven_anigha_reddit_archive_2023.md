@@ -1,6 +1,6 @@
 # Ven Anīgha Reddit Archive 2023
 
-**Generated:** 2026-12-20 04:42:06 UTC
+**Generated:** 2026-12-27 05:24:56 UTC
 
 **Saved records in this volume:** 84 discussions and 271 comments.
 
@@ -1914,11 +1914,11 @@ In the end, should the aim of one rather be to cultivate dispassion towards thes
 ---
 
 **r/HillsideHermitage** | Posted by Large-Marionberry639 _2023-11-24 14:02:39_
-### [Formal Practice to help in day to day life](https://www.reddit.com/r/HillsideHermitage/comments/182ss21/formal_practice_to_help_in_day_to_day_life/)
+### [Formal Practice to help in day to day life]()
 
  How can a beginner incorporate a formal practice that will help in enduring the intense pressure arising during the day to day life while acting according to “ seeing danger in the slightest fault”? Could endurance during formal sit in a controlled environment help in endurance during day to day life? Any practical advices? 
 
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/182ss21/formal_practice_to_help_in_day_to_day_life/kamlqvq/)** _2023-11-24 23:21:41_:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/182ss21/deleted_by_user/kamlqvq/)** _2023-11-24 23:21:41_:
 
     To add to what u/bodily_heartfulness wrote:
 
@@ -1927,7 +1927,7 @@ In the end, should the aim of one rather be to cultivate dispassion towards thes
     That serves to illustrate the gratuitous divide between "formal" and "everday" practice which causes you to  exclude certain choices from your attempts to flush out greed, aversion and delusion. On the basis of that, you may well be able to abandon almost all coarse, *external* acts rooted in unwholesome intentions, which very dedicated technique-meditators are often able to do, but the entire thing for them would still be underlied by their attitudes towards the "formal practice" which they exempted from investigation and careful "observation" in the same way they spend their time observing irrelevant *sense objects*.
 
     Thinking about the ways in which you're still acting out by body and speech in unwholesome ways and then reflecting on *why* such actions should be avoided , not just taking it as a sense of duty, until you feel no desire to commit those actions anymore is a practice everyone should be doing. It will be abstract in the beginning and you will probably just be giving overly rationalized reasons without actually seeing the danger of defilement within yourself, but over time , especially if you make the effort to restrain the actions anyway, you get to see the "right level" where contemplation should apply and where it ceases to be abstract. That means it begins to work every single time  at purifying the mind, to the point where all you'd need to do to put defilements to rest is think/remember (sati), regardless of what you're occupied with (unless it's unwholesome, of course).
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/182ss21/formal_practice_to_help_in_day_to_day_life/kbbyd3e/)** _2023-11-29 23:29:02_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/182ss21/deleted_by_user/kbbyd3e/)** _2023-11-29 23:29:02_ *(in reply to a comment not included)*:
 
     >Is it then possible for someone who is not a monk to attain stream entry without engaging in the formal practice of the Anapanasati Sutta?
 
@@ -1936,7 +1936,7 @@ In the end, should the aim of one rather be to cultivate dispassion towards thes
     If you read carefully, for example in MN 56, you see that what led them to stream entry was that the mind was first confident in the renunciation of sensual pleasures, and there was no "formal" practice involved—they simply heard the Four Noble Truths after the mind was settled in that absence of interest in sensuality (and they were listening to a Dhamma talk, meaning that achieving that relative freedom from hindrances did not involve what people think it does, but rather recognizing the danger of sensual pleasures as the Buddha pointed it out to them).
 
     Anapanasati is an [advanced practice](https://suttacentral.net/sn54.11/en/sujato?lang=en), so if one is actually succeeding in it (and not something else that's not relevant), there must be equally advanced results to show for it, such as abandonment of sensuality not just at the present instant of "formal practice" (just as a person might find themselves not wanting sensuality when they have something else to keep them occupied) but in the future as well. And this is the [*basic* development of it,](https://suttacentral.net/sn54.6/en/sujato?lang=en) without going into the full description of the Anapanasati Sutta.
-- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/182ss21/formal_practice_to_help_in_day_to_day_life/kbclbn8/)** _2023-11-30 02:10:52_ *(in reply to a comment not included)*:
+- **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/182ss21/deleted_by_user/kbclbn8/)** _2023-11-30 02:10:52_ *(in reply to a comment not included)*:
 
     >If a layperson does succeed in attaining permanent abandonment of sensuality, can they go on to practice the Buddha's Anapanasati?
 
